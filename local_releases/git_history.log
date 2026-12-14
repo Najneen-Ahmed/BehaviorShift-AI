@@ -1,0 +1,26 @@
+$ git branch
+  development
+  feature/core-analytics
+  feature/unit-tests
+* main
+
+$ git tag -n
+v0.1.0          Initial development structure
+v0.2.0          Core implementation milestone
+v0.3.0          Unit testing completion
+v1.0.0          Unit 5 core prototype release
+
+$ git log --oneline --graph --all --decorate
+*   a449889 (HEAD -> main, tag: v1.0.0) Merge validated Unit 5 core prototype for release
+|\  
+| * 939e137 (development) Document reproducible Unit 5 release and publishing steps
+| *   ef12d2d (tag: v0.3.0) Merge tested core and regression fix
+| |\  
+| | * 573659b (feature/unit-tests) Make schema initialization idempotent and verify unit tests
+| | * 5eae869 Add 41 unit cases and capture initial storage regression failure
+| |/  
+| * 8ea6051 (tag: v0.2.0) Merge core analytics implementation
+|/| 
+| * 1ae7398 (feature/core-analytics) Implement RFM, prediction and retention core (FR-04 to FR-06)
+|/  
+* e1f3a22 (tag: v0.1.0) Initialize Unit 5 prototype structure
